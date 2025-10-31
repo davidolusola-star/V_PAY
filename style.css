@@ -1,0 +1,178 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+#container{
+  width:100%;
+  min-height:100vh;
+  background:cornsilk;
+  display:flex;
+  flex-wrap:wrap;
+  position:relative;
+}
+
+/* LEFT & RIGHT SECTION */
+#left{
+  width:60%;
+  background:cornsilk;
+  min-height:100vh;
+}
+
+#right{
+  width:40%;
+  min-height:100vh;
+}
+
+/* bg image */
+#title{
+  position: absolute;
+  width:40vw;
+  max-width:600px;
+  height:auto;
+  margin-left: 9%;
+  margin-top: 6%;
+}
+
+/* LOGO */
+#logo{
+  position:absolute;
+  top:1.5%;
+  left:3%;
+  width:70px;
+}
+
+/* MENU ITEMS */
+.dan,.fo,.dax,.daj{
+  position:absolute;
+  color: dimgray;
+  top:2.3%;
+  font-size:1vw;
+  min-font-size:14px;
+  font-weight:600;
+}
+
+.dan{ left:15%; }
+.fo{ left:25%; }
+.dax{ left:35%; }
+.daj{ left:45%; }
+
+/* GET STARTED BUTTON */
+.log{
+  position:absolute;
+  top:2%;
+  right:4%;
+  padding:8px 12px;
+  background:red;
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:4px;
+  font-size:1vw;
+  min-font-size:13px;
+}
+
+/* MAIN TEXT */
+.fancy{
+  position:absolute;
+  left:13%;
+  color:darkred;
+  font-weight:lighter;
+  font-size:5vw;
+  top:25%;
+}
+
+.opiu{
+  position:absolute;
+  left:13%;
+  top:65%;
+  font-size:1.4vw;
+  line-height:22px;
+  max-width:450px;
+}
+
+/* BUTTONS */
+.vaw,.vaw2{
+  position:absolute;
+  top:82%;
+  padding:10px;
+  width:160px;
+  border:none;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.vaw{
+  left:13%;
+  background:red;
+  color:white;
+}
+
+.vaw2{
+  left:27%;
+  background:cornsilk;
+  border:2px solid red;
+  color:red;
+}
+
+/* ✅ FULL RESPONSIVE */
+@media(max-width:768px){
+
+  #left,#right{
+    width:100%;
+    min-height:50vh;
+  }
+
+  #logo{
+    width:55px;
+    position:static;
+    margin:10px auto;
+    display:block;
+  }
+
+  /* Menu */
+  .dan,.fo,.dax,.daj,.log{
+    position:static;
+    display:inline-block;
+    margin:6px 10px;
+    font-size:14px;
+  }
+
+  .log{
+    display:block;
+    margin:10px auto;
+    font-size:14px;
+  }
+
+  /* Title text */
+  .fancy{
+    position:static;
+    font-size:12vw;
+    text-align:center;
+    margin-top:20px;
+  }
+
+  .opiu{
+    position:static;
+    width:90%;
+    margin:10px auto;
+    text-align:center;
+    font-size:14px;
+  }
+
+  .vaw,.vaw2{
+    position:static;
+    width:80%;
+    margin:10px auto;
+    display:block;
+  }
+
+  #title{
+    width:70vw;
+    margin:0 auto;
+    position:static;
+    display:block;
+  }
+}
